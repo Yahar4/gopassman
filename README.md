@@ -25,7 +25,7 @@ Option 2: Install via go install
 If you have Go (version 1.16+) installed, run:
 
 ```bash
-go install github.com/yourusername/gopassman@latest
+go install github.com/Yahar4/gopassman@latest
 ```
 
 The binary will be placed in $GOPATH/bin (usually ~/go/bin), which should be in your PATH.
@@ -38,4 +38,5 @@ git clone https://github.com/yourusername/gopassman.git
 cd gopassman
 make build
 ```
+
 
