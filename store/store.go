@@ -221,7 +221,7 @@ func Init(password string) error {
 		return err
 	}
 	if _, err := os.Stat(path); err == nil {
-		return fmt.Errorf("хранилище уже существует")
+		return fmt.Errorf("vault already exists")
 	}
 
 	store, err := encryptEntries([]Entry{}, password)
