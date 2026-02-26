@@ -16,6 +16,8 @@ import (
 )
 
 type Entry struct {
+	Name     string `json:"name"`
+	Username string `json:"username"`
 	Service  string `json:"service"`
 	Password string `json:"password"`
 }
@@ -139,6 +141,7 @@ func (s *Store) decryptEntries(password string) ([]Entry, error) {
 	}
 	return entries, nil
 }
+
 func (s *Store) Save(password string, entries []Entry) error {
 	newStore, err := encryptEntries(entries, password)
 	if err != nil {
@@ -180,6 +183,8 @@ func Load(password string) (*Store, []Entry, error) {
 	if err != nil {
 		return nil, nil, err
 	}
+
+	fmt.Println(path)
 
 	data, err := os.ReadFile(path)
 	if os.IsNotExist(err) {

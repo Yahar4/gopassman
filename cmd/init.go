@@ -7,10 +7,9 @@ import (
 	"github.com/spf13/cobra"
 )
 
-// initCmd represents the init command
 var initCmd = &cobra.Command{
 	Use:   "init",
-	Short: "This function initializes storage on user machine locally",
+	Short: "initializes storage (vault) on user machine locally",
 	Run: func(cmd *cobra.Command, args []string) {
 		password, err := store.ReadPassword("Enter the master-password: ")
 		if err != nil {
