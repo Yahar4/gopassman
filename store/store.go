@@ -18,7 +18,6 @@ import (
 type Entry struct {
 	Name     string `json:"name"`
 	Username string `json:"username"`
-	Service  string `json:"service"`
 	Password string `json:"password"`
 }
 
