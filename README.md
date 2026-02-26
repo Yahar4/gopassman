@@ -34,9 +34,10 @@ Option 3: Build from source
 Clone the repository and build manually:
 
 ```bash
-git clone https://github.com/yourusername/gopassman.git
+git clone https://github.com/Yahar4/gopassman.git
 cd gopassman
 make build
 ```
+
 
 
